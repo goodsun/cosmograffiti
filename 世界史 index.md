@@ -3,7 +3,7 @@ title: 世界史 index — 時間×空間で「世界」を再定義する
 subtitle: 歴史は「いつ×どこ」のマトリクス。両軸とも人間が引いた線だと疑うことから始める
 created: 2026-06-05 10:00
 updated: 2026-06-05 10:20
-category: world-history
+category: cosmograffiti
 tags: [世界史, index, 世界の再定義, 時間軸, 空間軸, 学び直し]
 source: claude
 ---
